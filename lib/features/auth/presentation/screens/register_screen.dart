@@ -44,7 +44,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
       );
 
       if (mounted) {
-        context.go('/onboarding/goal');
+        context.go('/onboarding/basics');
       }
     } catch (e) {
       if (mounted) {
@@ -184,7 +184,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                         TextButton(
                           onPressed: authState.isLoading
                               ? null
-                              : () => context.go('/login'),
+                              : () => context.go('/onboarding/basics'),
                           child: const Text('Iniciar Sesión'),
                         ),
                       ],

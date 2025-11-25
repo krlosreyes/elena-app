@@ -68,7 +68,7 @@ class _OnboardingBasicsScreenState
         title: const Text('Paso 2 de 4'),
         leading: IconButton(
           icon: const Icon(Icons.arrow_back),
-          onPressed: () => context.go('/onboarding/goal'),
+          onPressed: () => context.go('/onboarding/measurements'),
         ),
       ),
       body: SafeArea(

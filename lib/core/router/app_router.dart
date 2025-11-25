@@ -2,10 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:firebase_auth/firebase_auth.dart';
-
 import '../../features/auth/presentation/screens/login_screen.dart';
 import '../../features/auth/presentation/screens/register_screen.dart';
-import '../../features/onboarding/presentation/screens/onboarding_goal_screen.dart';
 import '../../features/onboarding/presentation/screens/onboarding_basics_screen.dart';
 import '../../features/onboarding/presentation/screens/onboarding_measurements_screen.dart';
 import '../../features/onboarding/presentation/screens/onboarding_results_screen.dart';
@@ -53,10 +51,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       ),
 
       // Onboarding routes
-      GoRoute(
-        path: '/onboarding/goal',
-        builder: (context, state) => const OnboardingGoalScreen(),
-      ),
+
       GoRoute(
         path: '/onboarding/basics',
         builder: (context, state) => const OnboardingBasicsScreen(),
